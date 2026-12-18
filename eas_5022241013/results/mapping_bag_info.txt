@@ -1,0 +1,15 @@
+path:        /home/zahran/catkin_ws/src/SRO_robot_patroli/bags/mapping.bag
+version:     2.0
+duration:    8:19s (499s)
+start:       Jan 01 1970 07:00:02.20 (2.20)
+end:         Jan 01 1970 07:08:22.05 (502.05)
+size:        25.6 MB
+messages:    57291
+compression: none [34/34 chunks]
+types:       nav_msgs/Odometry     [cd5e73d190d741a2f92e81eda573aca7]
+             sensor_msgs/LaserScan [90c7ef2dc6895d81024acba2ac42f369]
+             tf2_msgs/TFMessage    [94810edda583a504dfda3829e70d7eec]
+topics:      /odom        14996 msgs    : nav_msgs/Odometry    
+             /scan         2499 msgs    : sensor_msgs/LaserScan
+             /tf          39795 msgs    : tf2_msgs/TFMessage    (3 connections)
+             /tf_static       1 msg     : tf2_msgs/TFMessage

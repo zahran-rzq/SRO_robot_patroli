@@ -1,0 +1,25 @@
+path:        /home/zahran/catkin_ws/src/SRO_robot_patroli/bags/mission.bag
+version:     2.0
+duration:    6:41s (401s)
+start:       Jan 01 1970 07:00:31.87 (31.87)
+end:         Jan 01 1970 07:07:12.94 (432.94)
+size:        24.3 MB
+messages:    44953
+compression: none [32/32 chunks]
+types:       eas_5022241013/ObstacleStatus           [515f7175e271872f1ae287468d9ff917]
+             geometry_msgs/PoseWithCovarianceStamped [953b798c0f514ff060a53a3498ce6246]
+             geometry_msgs/Twist                     [9f195f881246fdfa2798d1d3eebca84a]
+             nav_msgs/Odometry                       [cd5e73d190d741a2f92e81eda573aca7]
+             nav_msgs/Path                           [6227e2b7e9cce15051f669a5e197bbf7]
+             sensor_msgs/LaserScan                   [90c7ef2dc6895d81024acba2ac42f369]
+             std_msgs/String                         [992ce8a1687cec8c8bd883ec73ca41d1]
+             tf2_msgs/TFMessage                      [94810edda583a504dfda3829e70d7eec]
+topics:      /amcl_pose           337 msgs    : geometry_msgs/PoseWithCovarianceStamped
+             /cmd_vel            3033 msgs    : geometry_msgs/Twist                    
+             /obstacle_status    1893 msgs    : eas_5022241013/ObstacleStatus          
+             /odom              12033 msgs    : nav_msgs/Odometry                      
+             /patrol_state          8 msgs    : std_msgs/String                        
+             /robot_path          336 msgs    : nav_msgs/Path                          
+             /scan               2004 msgs    : sensor_msgs/LaserScan                  
+             /tf                25308 msgs    : tf2_msgs/TFMessage                      (3 connections)
+             /tf_static             1 msg     : tf2_msgs/TFMessage

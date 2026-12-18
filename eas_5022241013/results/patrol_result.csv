@@ -1,0 +1,7 @@
+name,room,x,y,yaw,status,duration_s,start_time
+p1,Ruang Tamu (barat laut),-4.0,3.4,0.02,sukses,18.0,41.4
+p2,Kamar Tidur 1 (timur laut),4.9,3.6,-1.41,sukses,75.9,59.4
+p3,Dapur (tenggara),5.8,-2.0,3.1,sukses,30.2,135.3
+p4,Ruang Tengah (selatan),-1.2,-1.7,3.1,sukses,53.8,165.5
+p5,Kamar Tidur 2 (barat daya),-6.5,-1.5,0.62,sukses,82.8,219.3
+home,home,-3.0,1.0,0.0,sukses,42.0,302.1
