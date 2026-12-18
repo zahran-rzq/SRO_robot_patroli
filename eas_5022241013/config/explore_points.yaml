@@ -1,0 +1,19 @@
+home: {x: -3.0, y: 1.0, yaw: 0.0}
+points:
+  - {name: ruang_tengah_utara, room: ruang_tengah, x: -3.0, y: 3.8, yaw: 1.57}
+  - {name: kamar_barat_utara, room: kamar_barat_utara, x: -6.3, y: 3.2, yaw: 3.14}
+  - {name: pintu_kamar_barat, room: kamar_barat_selatan, x: -6.3, y: 1.5, yaw: -1.57}
+  - {name: kamar_barat_selatan_a, room: kamar_barat_selatan, x: -6.3, y: -0.5, yaw: -1.57}
+  - {name: kamar_barat_selatan_b, room: kamar_barat_selatan, x: -6.3, y: -3.2, yaw: 3.14}
+  - {name: ruang_tengah, room: ruang_tengah, x: -2.0, y: 3.0, yaw: 0.0}
+  - {name: ruang_timur_barat, room: ruang_timur, x: 3.5, y: 2.0, yaw: 0.0}
+  - {name: pintu_kamar_kecil, room: kamar_kecil, x: 2.8, y: 4.6, yaw: 3.14}
+  - {name: kamar_kecil, room: kamar_kecil, x: 1.1, y: 3.2, yaw: 1.57}
+  - {name: ruang_timur_utara, room: ruang_timur, x: 5.0, y: 4.2, yaw: 0.0}
+  - {name: ruang_timur_timur, room: ruang_timur, x: 6.6, y: 2.2, yaw: -1.57}
+  - {name: pintu_tenggara, room: kamar_tenggara, x: 6.2, y: 0.8, yaw: -1.57}
+  - {name: kamar_tenggara, room: kamar_tenggara, x: 6.2, y: -1.0, yaw: -1.57}
+  - {name: celah_selatan, room: ruang_selatan, x: 1.1, y: -1.2, yaw: -1.57}
+  - {name: selatan_timur, room: ruang_selatan, x: 3.0, y: -3.0, yaw: 3.14}
+  - {name: selatan_tengah, room: ruang_selatan, x: -1.0, y: -3.5, yaw: 3.14}
+  - {name: selatan_barat, room: ruang_selatan, x: -3.5, y: -1.5, yaw: 1.57}

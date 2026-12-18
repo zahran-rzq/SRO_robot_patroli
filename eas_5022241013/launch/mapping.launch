@@ -1,0 +1,18 @@
+<launch>
+  <arg name="points_file" default="$(find eas_5022241013)/config/explore_points.yaml"/>
+  <arg name="result_csv" default="$(find eas_5022241013)/results/explore_result.csv"/>
+
+  <include file="$(find turtlebot3_slam)/launch/turtlebot3_slam.launch">
+    <arg name="slam_methods" value="gmapping"/>
+    <arg name="open_rviz" value="false"/>
+  </include>
+  <param name="turtlebot3_slam_gmapping/linearUpdate" value="0.25"/>
+  <param name="turtlebot3_slam_gmapping/angularUpdate" value="0.1"/>
+  <include file="$(find turtlebot3_navigation)/launch/move_base.launch"/>
+
+  <node pkg="eas_5022241013" type="mission_manager.py" name="mission_manager" output="screen">
+    <param name="points_file" value="$(arg points_file)"/>
+    <param name="result_csv" value="$(arg result_csv)"/>
+    <param name="wait_amcl" value="false"/>
+  </node>
+</launch>

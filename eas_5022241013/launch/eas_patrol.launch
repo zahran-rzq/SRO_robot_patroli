@@ -1,0 +1,30 @@
+<launch>
+  <arg name="points_file" default="$(find eas_5022241013)/config/patrol_points.yaml"/>
+  <arg name="result_csv" default="$(find eas_5022241013)/results/patrol_result.csv"/>
+  <arg name="path_file" default="$(find eas_5022241013)/results/path_summary.csv"/>
+  <arg name="autostart" default="true"/>
+  <arg name="open_rviz" default="false"/>
+
+  <include file="$(find turtlebot3_bringup)/launch/turtlebot3_remote.launch"/>
+
+  <node pkg="map_server" type="map_server" name="map_server" args="$(find eas_5022241013)/maps/map.yaml"/>
+
+  <include file="$(find turtlebot3_navigation)/launch/amcl.launch">
+    <arg name="initial_pose_x" value="-3.0"/>
+    <arg name="initial_pose_y" value="1.0"/>
+  </include>
+  <include file="$(find turtlebot3_navigation)/launch/move_base.launch"/>
+
+  <node pkg="eas_5022241013" type="mission_manager.py" name="mission_manager" output="screen">
+    <param name="points_file" value="$(arg points_file)"/>
+    <param name="result_csv" value="$(arg result_csv)"/>
+    <param name="autostart" value="$(arg autostart)"/>
+  </node>
+  <node pkg="eas_5022241013" type="safety_monitor.py" name="safety_monitor" output="screen"/>
+  <node pkg="eas_5022241013" type="path_logger.py" name="path_logger" output="screen">
+    <param name="out_file" value="$(arg path_file)"/>
+  </node>
+
+  <node if="$(arg open_rviz)" pkg="rviz" type="rviz" name="rviz"
+        args="-d $(find eas_5022241013)/rviz/eas.rviz"/>
+</launch>
