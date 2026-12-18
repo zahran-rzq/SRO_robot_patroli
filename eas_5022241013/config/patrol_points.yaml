@@ -1,3 +1,7 @@
 home: {x: -3.0, y: 1.0, yaw: 0.0}
 points:
-  - {name: p1, room: placeholder, x: -2.0, y: 1.0, yaw: 0.0}
+  - {name: p1, room: "Ruang Tamu (barat laut)", x: -4.0, y: 3.4, yaw: 0.02}
+  - {name: p2, room: "Kamar Tidur 1 (timur laut)", x: 4.9, y: 3.6, yaw: -1.41}
+  - {name: p3, room: "Dapur (tenggara)", x: 5.8, y: -2.0, yaw: 3.10}
+  - {name: p4, room: "Ruang Tengah (selatan)", x: -1.2, y: -1.7, yaw: 3.10}
+  - {name: p5, room: "Kamar Tidur 2 (barat daya)", x: -6.5, y: -1.5, yaw: 0.62}
