@@ -31,8 +31,8 @@ sudo apt install ros-noetic-turtlebot3* ros-noetic-slam-gmapping \
 ## Build
 
 ```
-cd ~/catkin_ws/src
 git clone https://github.com/zahran-rzq/SRO_robot_patroli.git
+ln -s $(pwd)/SRO_robot_patroli/eas_5022241013 ~/catkin_ws/src/eas_5022241013
 cd ~/catkin_ws && catkin_make
 source devel/setup.bash
 export TURTLEBOT3_MODEL=burger
