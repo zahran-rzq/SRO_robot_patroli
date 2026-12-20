@@ -2,3 +2,4 @@ bags/
 *.bag
 build/
 *.mkv
+report/
