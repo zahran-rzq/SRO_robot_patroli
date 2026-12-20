@@ -86,6 +86,6 @@ python3 scripts/pose_analysis.py ../bags/mission.bag maps/map.yaml results
 
 `./demo.sh` menjalankan Gazebo dan `eas_patrol.launch`. Dengan `./demo.sh --record` misi direkam ke `bags/mission.bag`. Jalankan di dalam lingkungan ROS yang sudah di-source.
 
-## Rosbag dan laporan
+## Rosbag, video, dan laporan
 
-Berkas bag (`mapping.bag`, `mission.bag`) tidak ada di repositori karena ukurannya; tautannya ada di laporan. Laporan dibuat dengan `python3 report/build_report.py` (butuh python-docx) dari template kelas.
+Berkas bag ada di folder `bags/` (`mapping.bag` dan `mission.bag`). Video demo misi patroli (Gazebo dan RViz berdampingan): https://youtu.be/mCseInRhQa8. Laporan dibuat dengan `python3 report/build_report.py` (butuh python-docx) dari template kelas.
