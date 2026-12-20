@@ -142,7 +142,7 @@ cell_text(t0.cell(4, 1), ': https://youtu.be/mCseInRhQa8')
 cell_text(t0.cell(5, 1), ': https://github.com/zahran-rzq/SRO_robot_patroli/tree/main/bags')
 set_par(P[15], 'Surabaya, 20 Desember 2026')
 set_par(P[17], 'Nama / NRP: Muhammad Zahran Razzaq / 5022241013')
-fill_par(P[19], 'Pembuatan proyek ini dibantu oleh model AI Gemini untuk menyusun kerangka node ROS, berkas launch, skrip analisis pose, dan perapian laporan. Seluruh keluaran saya periksa ulang dan diuji langsung di simulasi Gazebo serta RViz, lalu dicocokkan dengan log misi, isi rosbag, dan ketentuan soal.')
+fill_par(P[19], 'Dalam pengerjaan proyek ini, saya memanfaatkan model AI Gemini sebagai alat bantu untuk penulisan kode ROS, konfigurasi launch, debugging, dan perapian struktur laporan. Arahan rancangan sistem, penentuan batasan pengerjaan, pengujian langsung simulasi di Gazebo dan RViz, serta pemeriksaan ulang isi kode, rosbag, dan laporan terhadap ketentuan soal tetap saya lakukan sendiri.')
 for idx in (23, 24, 25):
     P[idx]._p.getparent().remove(P[idx]._p)
 
