@@ -142,8 +142,9 @@ cell_text(t0.cell(4, 1), ': https://youtu.be/mCseInRhQa8')
 cell_text(t0.cell(5, 1), ': https://github.com/zahran-rzq/SRO_robot_patroli/tree/main/bags')
 set_par(P[15], 'Surabaya, 20 Desember 2026')
 set_par(P[17], 'Nama / NRP: Muhammad Zahran Razzaq / 5022241013')
-blank(P[19])
-blank(P[25])
+fill_par(P[19], 'Pembuatan proyek ini dibantu oleh model AI Gemini untuk menyusun kerangka node ROS, berkas launch, skrip analisis pose, dan perapian laporan. Seluruh keluaran saya periksa ulang dan diuji langsung di simulasi Gazebo serta RViz, lalu dicocokkan dengan log misi, isi rosbag, dan ketentuan soal.')
+for idx in (23, 24, 25):
+    P[idx]._p.getparent().remove(P[idx]._p)
 
 env = [
     'Ubuntu 20.04.6 LTS dalam distrobox (container) di atas host Ubuntu 22.04.5 LTS, kernel 6.8.0-149',
